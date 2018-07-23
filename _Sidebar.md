@@ -1,1 +1,1 @@
-test sb
+[page1](https://github.com/org-itbiz/static_web/wiki/tutorial)
