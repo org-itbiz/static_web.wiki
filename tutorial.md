@@ -1,7 +1,6 @@
 ssh-key 생성
 https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/
-```
-START_HJSON
+```_HJSON
 {
     "http": "http://192.168.1.112:3300",
     "ws": "112.113.11.123",
@@ -10,5 +9,4 @@ START_HJSON
         "https://csdn.net/?q=csdn"
     ]
 }
-END_HJSON
 ```
